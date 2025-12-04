@@ -1,0 +1,26 @@
+---
+- name: Install nginx
+  ansible.builtin.yum:
+    name: nginx
+    state: present
+
+- name: Start and enable nginx svc
+  ansible.builtin.service:
+    name: nginx
+    state: started
+    enabled: yes
+
+- name: Add custom root page
+  ansible.builtin.template:
+    src: index.html.j2
+    dest: /usr/share/nginx/html/index.html
+    mode: '0644'
+  notify:
+    - restart nginx svc
+
+- name: Dummy task
+  ansible.builtin.debug:
+    msg: |
+      this is a dummy message
+      this is a dummy message
+      this is a dummy message
