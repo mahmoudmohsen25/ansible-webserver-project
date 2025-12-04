@@ -1,3 +1,4 @@
+HEAD
 # Ansible Webserver Project
 
 ## Overview
@@ -140,3 +141,7 @@ After running the playbook, each node will have: - Nginx installed\
 ## Author
 
 Automation project created for training and DevOps practice.
+=======
+# ansible-webserver-project
+A full Ansible automation project that deploys and configures Nginx on multiple nodes using roles, templates, handlers, and a custom inventory. Includes SSH setup and server provisioning.
+a6bd127a149081796335e925de243b25aa22fb7a
